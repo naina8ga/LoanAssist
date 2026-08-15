@@ -1,0 +1,14 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+scipy>=1.9
+joblib>=1.2
+streamlit>=1.28
+
+# Optional, used only if you swap the Gradient Boosting model for real XGBoost
+# (see the note at the top of src/train_models.py):
+# xgboost>=1.7
+# shap>=0.42
+# imbalanced-learn>=0.10

@@ -1,0 +1,14 @@
+{
+  "version": "v20260815_211735",
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "model": "Gradient Boosting",
+    "accuracy": 0.775,
+    "precision": 0.8211382113821138,
+    "recall": 0.8782608695652174,
+    "f1": 0.8487394957983193,
+    "roc_auc": 0.8152657004830918
+  },
+  "cv_roc_auc_mean": 0.9236531190926275,
+  "cv_roc_auc_std": 0.02023399141393353
+}

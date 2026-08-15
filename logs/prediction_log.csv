@@ -1,0 +1,2 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,prediction,confidence,model_version,timestamp
+Male,Yes,0,Graduate,No,4500,0,120,360,1.0,Urban,✅ Approved,0.5219,v20260815_211735,2026-08-15T21:18:24
